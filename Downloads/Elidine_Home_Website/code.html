@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Luxe Braids SPA Home - Espresso Edition</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#6D4D3A",
+                        "background-light": "#ffffff",
+                        "background-dark": "#050404",
+                    },
+                    fontFamily: {
+                        "display": ["Poppins", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .glass-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+        .glass-card-deep {
+            background: rgba(109, 77, 58, 0.15);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 1px solid rgba(109, 77, 58, 0.3);
+        }
+        .hero-overlay {
+            background: linear-gradient(to right, rgba(5, 4, 4, 0.95) 0%, rgba(5, 4, 4, 0.4) 50%, rgba(5, 4, 4, 0.1) 100%);
+        }
+        .text-glow {
+            text-shadow: 0 0 30px rgba(109, 77, 58, 0.5);
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050404;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #6D4D3A;
+            border-radius: 10px;
+        }
+        @keyframes subtle-zoom {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.1); }
+        }
+        .animate-subtle-zoom {
+            animation: subtle-zoom 20s infinite alternate ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white selection:bg-primary/40 overflow-x-hidden">
+<nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[90%] max-w-[960px]">
+<div class="glass-card rounded-full px-6 py-3 flex items-center justify-between border-white/20">
+<div class="flex items-center gap-3">
+<div class="size-8 bg-primary rounded-full flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-xl font-bold">flare</span>
+</div>
+<h1 class="font-black tracking-tighter text-lg">LUXE</h1>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#styles">Styles</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#about">Narrative</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#reviews">Journal</a>
+<button class="bg-white text-black px-6 py-2 rounded-full text-xs font-extrabold uppercase tracking-widest hover:bg-primary hover:text-white transition-all">Book Now</button>
+</div>
+<button class="md:hidden material-symbols-outlined">menu</button>
+</div>
+</nav>
+<main class="relative">
+<section class="relative min-h-screen flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Captivating braided hairstyle on female model" class="w-full h-full object-cover animate-subtle-zoom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxSoI_iGjYjwTk-4MW8M7LJDJogPbwf6TsYrGJtbZKWkEohBNjeN1Rtw-aXDLEF12dY38uNNdlJt8ZJUpqo4T4Y7hHkN3crgrxD0T2xNUbfGCNjYw-gjOL-idL3j9XsvIYKNeUgskZ1n2qIXT52n8pAcQ1sLc72VX3boauuNgDxzpC0l7muOmYZ9F_EzkoPk0zwtM1KIb1QdCDEPHqAWEQ0iu7Y5Ys627-NpdUvkNu3Pj9-fz21OCKX9Pd5-R2x5hPUtdEnkOlsZo"/>
+<div class="absolute inset-0 hero-overlay"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-60"></div>
+</div>
+<div class="max-w-[1200px] w-full mx-auto px-4 relative z-10">
+<div class="max-w-3xl flex flex-col gap-8">
+<div>
+<span class="text-primary font-bold tracking-[0.4em] uppercase text-xs mb-4 block">Editorial Hair Artistry</span>
+<h1 class="text-6xl md:text-8xl lg:text-9xl font-black leading-[0.9] tracking-tighter text-glow">
+                        THE ART<br/>OF THE<br/><span class="text-primary italic">BRAID</span>
+</h1>
+</div>
+<p class="text-lg md:text-xl text-white/80 max-w-lg leading-relaxed drop-shadow-md">
+                    Where heritage meets high-tech luxury. Discover intricate styles meticulously crafted for the modern woman of color.
+                </p>
+<div class="flex flex-wrap gap-4 mt-4">
+<button class="bg-primary text-white h-16 px-10 rounded-xl font-bold text-lg hover:brightness-110 transition-all flex items-center gap-2 shadow-lg shadow-primary/20">
+                        Secure Session <span class="material-symbols-outlined">arrow_outward</span>
+</button>
+<button class="glass-card h-16 px-10 rounded-xl font-bold text-lg hover:bg-white/10 transition-colors border-white/20">
+                        Portfolio
+                    </button>
+</div>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-50">
+<span class="text-[10px] font-bold uppercase tracking-[0.3em]">Explore</span>
+<div class="w-px h-12 bg-gradient-to-b from-primary to-transparent"></div>
+</div>
+</section>
+<section class="py-24 px-4 max-w-[1200px] mx-auto" id="styles">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div>
+<h2 class="text-4xl md:text-6xl font-black tracking-tighter mb-4">SIGNATURE<br/>COLLECTION</h2>
+<p class="text-white/50 max-w-sm">A curated selection of styles that blend traditional techniques with contemporary aesthetics.</p>
+</div>
+<div class="flex gap-3">
+<button class="size-14 rounded-full border-2 border-white/20 flex items-center justify-center hover:bg-primary transition-colors">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="size-14 rounded-full border-2 border-white/20 flex items-center justify-center hover:bg-primary transition-colors">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group relative aspect-[3/4] rounded-3xl overflow-hidden glass-card border-white/20">
+<img alt="Intricate knotless braids" class="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsFpmVnBqJKapdWXpbSEn-JzxsvGyV13ff9tbPONAmbS8O68fHH0kEOhE0Oa13T07gOZDBPDgL42vm9_Bo2xoXpDMynhL_AXw55oOKJhD-tR7LLgW9BXOSUei2JhCf_CMk0333JJP9psns9kpeVpKBuMGvUy_NKu-4xGU-R28_4NjhpTjNB0d4gKmQl4lKV6bMSjX3-qgw3QV8tXMSWKT9JmshV6KR_dLARSa8pH5HJA5hUp3YssLcUYqWhmg1jkPPGpZgEq9g2Ro"/>
+<div class="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute bottom-0 left-0 w-full p-8 translate-y-6 group-hover:translate-y-0 transition-all duration-500">
+<h4 class="text-2xl font-black mb-1">Knotless Excellence</h4>
+<p class="text-sm text-primary font-extrabold mb-6 uppercase tracking-wider">Starting at $180</p>
+<button class="w-full py-4 bg-white text-black font-black uppercase tracking-widest rounded-xl opacity-0 group-hover:opacity-100 transition-opacity">Select Style</button>
+</div>
+</div>
+<div class="group relative aspect-[3/4] rounded-3xl overflow-hidden glass-card border-white/20 md:mt-16">
+<img alt="Goddess locs aesthetic" class="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd6yopBhr0mvE5y75cJ7iy0dAiI9aW0BYmxnFl3MlM80Mm6WGhLc30pShqA0NiqOdYPQD_Vneg8WZzqt1E6DzNGOx-UzXgFvateaFfxtzx8goZseADF2mPs8uXG1-j1UTq5uObj_q22GgBZhsI86Q-EW9C4g9GzsaOrRhRHmJKGlGy1mhXIq6kwOZoGohF2AMxBuwWhTffFMD9ZElyXiqdx0QKGLKhCRIhMNOeRCJky_gh9w248E0wIHfZmv_E_IDoqXRgL7NcB2A"/>
+<div class="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute bottom-0 left-0 w-full p-8 translate-y-6 group-hover:translate-y-0 transition-all duration-500">
+<h4 class="text-2xl font-black mb-1">Ethereal Locs</h4>
+<p class="text-sm text-primary font-extrabold mb-6 uppercase tracking-wider">Starting at $250</p>
+<button class="w-full py-4 bg-white text-black font-black uppercase tracking-widest rounded-xl opacity-0 group-hover:opacity-100 transition-opacity">Select Style</button>
+</div>
+</div>
+<div class="group relative aspect-[3/4] rounded-3xl overflow-hidden glass-card border-white/20">
+<img alt="Stitched cornrows" class="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqXNnwOCbPtNLLwcdC4FBABqwt3n9dtt5Ew5r8Q8NTYwWgwH57g54y8QLUMwfoIpYUKiT71VJdp2v3bt4LuLgzjZyTm_ldqoDJZ__3QCY-nU66eO2-hex1bjSRQm1iJXZh2s2s5bjGCkPmPL6JWx1PjJe-lKhkwyKyZ6G-3n4CACtiPhKPxGbb6CswZF75yR7pZ_agmWXTxFXb-CTzhKJcsZBWwvaOwCMFZLZdI5We1YhU25SWVWWC4DAZ67Z8hi0YJ6U_V8xgTeY"/>
+<div class="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute bottom-0 left-0 w-full p-8 translate-y-6 group-hover:translate-y-0 transition-all duration-500">
+<h4 class="text-2xl font-black mb-1">Stitch Geometry</h4>
+<p class="text-sm text-primary font-extrabold mb-6 uppercase tracking-wider">Starting at $120</p>
+<button class="w-full py-4 bg-white text-black font-black uppercase tracking-widest rounded-xl opacity-0 group-hover:opacity-100 transition-opacity">Select Style</button>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 relative" id="about">
+<div class="max-w-[1200px] mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="order-2 lg:order-1 glass-card p-12 rounded-[3rem] relative overflow-hidden border-white/30">
+<div class="absolute top-0 right-0 p-8 text-primary/10">
+<span class="material-symbols-outlined text-[140px]">format_quote</span>
+</div>
+<h3 class="text-3xl font-bold mb-10 relative z-10">"Braiding is not just a service; it's a silent dialogue between history and identity."</h3>
+<p class="text-white/70 leading-relaxed mb-10 text-lg">
+                    Founded on the principles of precision and luxury, Luxe Braids was born from a desire to elevate the braiding experience. We treat every session as a collaborative art piece, ensuring the health of your natural hair remains our primary focus while delivering world-class aesthetics.
+                </p>
+<div class="flex items-center gap-5">
+<div class="size-16 rounded-full bg-primary/20 flex items-center justify-center border-2 border-primary/50">
+<span class="material-symbols-outlined text-primary text-3xl">verified</span>
+</div>
+<div>
+<p class="font-extrabold text-xl">Zara El-Amin</p>
+<p class="text-xs text-primary font-bold uppercase tracking-widest">Master Braider &amp; Founder</p>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<h2 class="text-primary font-black tracking-[0.4em] uppercase text-xs mb-6">The Narrative</h2>
+<h2 class="text-5xl md:text-6xl font-black tracking-tighter mb-12">REDEFINING THE<br/>CULTURAL CANVAS</h2>
+<div class="grid grid-cols-2 gap-6">
+<div class="aspect-square glass-card-deep rounded-3xl p-8 flex flex-col justify-between">
+<span class="material-symbols-outlined text-primary text-5xl">inventory_2</span>
+<div>
+<h4 class="font-bold text-xl mb-1">Premium Fiber</h4>
+<p class="text-sm text-white/50">Sourced exclusively for Luxe</p>
+</div>
+</div>
+<div class="aspect-square bg-primary rounded-3xl p-8 flex flex-col justify-between text-white shadow-xl shadow-primary/20">
+<span class="material-symbols-outlined text-5xl font-bold">schedule</span>
+<div>
+<h4 class="font-bold text-xl mb-1">Exclusive Care</h4>
+<p class="text-sm text-white/70">One-on-one sessions only</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-4">
+<div class="max-w-[1100px] mx-auto">
+<div class="glass-card rounded-[4rem] p-8 md:p-16 border-white/20 overflow-hidden relative shadow-2xl">
+<div class="absolute -top-32 -left-32 size-96 bg-primary/20 blur-[120px] rounded-full"></div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-16">
+<div>
+<h2 class="text-4xl md:text-5xl font-black tracking-tighter mb-8">RESERVE YOUR<br/>EXPERIENCE</h2>
+<p class="text-white/60 mb-10 text-lg">Select your preferred date. Our concierge will follow up to finalize the creative details of your style.</p>
+<div class="grid grid-cols-7 gap-3 mb-8">
+<div class="text-center text-[10px] uppercase text-white/40 font-bold py-2">Mon</div>
+<div class="text-center text-[10px] uppercase text-white/40 font-bold py-2">Tue</div>
+<div class="text-center text-[10px] uppercase text-white/40 font-bold py-2">Wed</div>
+<div class="text-center text-[10px] uppercase text-white/40 font-bold py-2">Thu</div>
+<div class="text-center text-[10px] uppercase text-white/40 font-bold py-2">Fri</div>
+<div class="text-center text-[10px] uppercase text-white/40 font-bold py-2">Sat</div>
+<div class="text-center text-[10px] uppercase text-white/40 font-bold py-2">Sun</div>
+<div class="aspect-square flex items-center justify-center text-white/20 text-xs font-semibold">28</div>
+<div class="aspect-square flex items-center justify-center text-white/20 text-xs font-semibold">29</div>
+<div class="aspect-square flex items-center justify-center text-white/20 text-xs font-semibold">30</div>
+<div class="aspect-square flex items-center justify-center text-white/20 text-xs font-semibold">31</div>
+<div class="aspect-square glass-card rounded-xl flex items-center justify-center text-xs hover:border-primary cursor-pointer transition-colors border-white/10">1</div>
+<div class="aspect-square glass-card rounded-xl flex items-center justify-center text-xs hover:border-primary cursor-pointer transition-colors border-white/10">2</div>
+<div class="aspect-square glass-card rounded-xl flex items-center justify-center text-xs hover:border-primary cursor-pointer transition-colors border-white/10">3</div>
+<div class="aspect-square glass-card rounded-xl flex items-center justify-center text-xs hover:border-primary cursor-pointer transition-colors border-white/10">4</div>
+<div class="aspect-square bg-primary text-white font-black rounded-xl flex items-center justify-center text-xs shadow-lg shadow-primary/20">5</div>
+<div class="aspect-square glass-card rounded-xl flex items-center justify-center text-xs hover:border-primary cursor-pointer transition-colors border-white/10">6</div>
+<div class="aspect-square glass-card rounded-xl flex items-center justify-center text-xs hover:border-primary cursor-pointer transition-colors border-white/10">7</div>
+<div class="aspect-square glass-card rounded-xl flex items-center justify-center text-xs hover:border-primary cursor-pointer transition-colors border-white/10">8</div>
+<div class="aspect-square glass-card rounded-xl flex items-center justify-center text-xs hover:border-primary cursor-pointer transition-colors border-white/10">9</div>
+<div class="aspect-square glass-card rounded-xl flex items-center justify-center text-xs hover:border-primary cursor-pointer transition-colors border-white/10">10</div>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<div class="glass-card-deep p-8 rounded-3xl border-primary/30">
+<label class="block text-[10px] uppercase tracking-[0.2em] text-primary font-black mb-3">Selected Date</label>
+<p class="text-2xl font-black">Friday, November 5th</p>
+</div>
+<div class="glass-card-deep p-8 rounded-3xl border-primary/30">
+<label class="block text-[10px] uppercase tracking-[0.2em] text-white/50 font-black mb-4">Available Time Slots</label>
+<div class="flex flex-wrap gap-3">
+<button class="px-5 py-3 rounded-xl border-2 border-white/10 text-xs font-bold hover:border-primary transition-all">09:00 AM</button>
+<button class="px-5 py-3 rounded-xl border-2 border-primary text-white text-xs font-bold bg-primary shadow-lg shadow-primary/20">01:00 PM</button>
+<button class="px-5 py-3 rounded-xl border-2 border-white/10 text-xs font-bold hover:border-primary transition-all">04:30 PM</button>
+</div>
+</div>
+<button class="w-full py-6 bg-white text-black font-black uppercase tracking-[0.2em] rounded-[2rem] hover:bg-primary hover:text-white transition-all shadow-xl shadow-black/40">
+                            Confirm Appointment
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<div class="fixed bottom-8 right-8 z-[100] flex flex-col items-end gap-5">
+<div class="glass-card w-80 rounded-[2.5rem] p-7 shadow-[0_20px_50px_rgba(0,0,0,0.5)] border-white/20 mb-2">
+<div class="flex items-center gap-4 mb-8">
+<div class="size-12 rounded-full bg-primary/20 flex items-center justify-center border border-primary/40">
+<div class="size-3 rounded-full bg-primary animate-ping"></div>
+</div>
+<div>
+<p class="font-black text-sm">Concierge Online</p>
+<p class="text-[10px] text-white/40 font-bold uppercase tracking-wider">Avg response: 2 mins</p>
+</div>
+</div>
+<div class="space-y-4 mb-8">
+<div class="glass-card-deep p-4 rounded-2xl rounded-tl-none text-xs leading-relaxed font-medium">
+                Hello! Looking for a specific style consultation for your texture?
+            </div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 py-4 bg-primary text-white rounded-2xl font-black text-xs flex items-center justify-center gap-2 hover:brightness-110 transition-all shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-sm">chat</span> CHAT
+            </button>
+<button class="flex-1 py-4 glass-card rounded-2xl font-black text-xs flex items-center justify-center gap-2 hover:bg-white/10 border-white/20">
+<span class="material-symbols-outlined text-sm">call</span> CALL
+            </button>
+</div>
+</div>
+<button class="size-20 rounded-full bg-primary text-white shadow-[0_10px_40px_rgba(109,77,58,0.5)] flex items-center justify-center hover:scale-105 active:scale-95 transition-all border-4 border-white/10">
+<span class="material-symbols-outlined text-4xl font-bold">support_agent</span>
+</button>
+</div>
+<footer class="py-24 px-4 border-t border-white/10 bg-black/50">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-start gap-16">
+<div class="max-w-xs">
+<div class="flex items-center gap-4 mb-8">
+<div class="size-8 bg-primary rounded-full shadow-lg shadow-primary/30"></div>
+<h2 class="font-black tracking-tighter text-2xl uppercase">Luxe Braids</h2>
+</div>
+<p class="text-white/50 text-sm leading-relaxed mb-10 font-medium">
+                Elevating the standard of hair artistry. Based in Atlanta, serving the global modern woman with excellence and heritage.
+            </p>
+<div class="flex gap-6">
+<a class="text-white/40 hover:text-primary transition-colors font-bold text-xs uppercase tracking-widest" href="#">Instagram</a>
+<a class="text-white/40 hover:text-primary transition-colors font-bold text-xs uppercase tracking-widest" href="#">TikTok</a>
+<a class="text-white/40 hover:text-primary transition-colors font-bold text-xs uppercase tracking-widest" href="#">Pinterest</a>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-16">
+<div>
+<h5 class="font-black mb-6 text-[10px] uppercase tracking-[0.3em] text-primary">Studio</h5>
+<ul class="space-y-3 text-sm text-white/60 font-medium">
+<li><a class="hover:text-white transition-colors" href="#">The Experience</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Our Styles</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Hair Health</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-black mb-6 text-[10px] uppercase tracking-[0.3em] text-primary">Book</h5>
+<ul class="space-y-3 text-sm text-white/60 font-medium">
+<li><a class="hover:text-white transition-colors" href="#">Pricing Guide</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Booking Policy</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Consultation</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-black mb-6 text-[10px] uppercase tracking-[0.3em] text-primary">Legal</h5>
+<ul class="space-y-3 text-sm text-white/60 font-medium">
+<li><a class="hover:text-white transition-colors" href="#">Privacy</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Terms</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto mt-24 pt-10 border-t border-white/5 text-center text-[10px] text-white/20 font-black tracking-[0.4em] uppercase">
+        © 2024 LUXE BRAIDS ARTISTRY. ALL RIGHTS RESERVED.
+    </div>
+</footer>
+
+</body></html>
